@@ -14,7 +14,7 @@ export default function MemoryCapsule() {
       icon: '🕰️',
       text: memories[nextIndex],
       wrong: false,
-      btnLabel: 'تمام',
+      btnLabel: 'فاكره',
       onClose: () => setIsOpen(false)
     })
   }

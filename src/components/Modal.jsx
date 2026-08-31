@@ -1,4 +1,3 @@
-import React from 'react'
 import { useSite } from '../context/SiteContext.jsx'
 
 export default function Modal() {
@@ -14,7 +13,7 @@ export default function Modal() {
           <>
             {modal.content}
             <button className="mt-4 bg-rose text-white font-tajawal font-bold text-sm px-7 py-2.5 rounded-full" onClick={closeModal}>
-              {modal.btnLabel || 'فاكره'}
+              {modal.btnLabel || 'تمام'}
             </button>
           </>
         ) : (
@@ -24,7 +23,7 @@ export default function Modal() {
               {modal ? modal.text : ''}
             </div>
             <button className="bg-rose text-white font-tajawal font-bold text-sm px-7 py-2.5 rounded-full" onClick={closeModal}>
-              {modal ? modal.btnLabel : 'فاكره'}
+              {modal ? modal.btnLabel : 'تمام'}
             </button>
           </>
         )}
